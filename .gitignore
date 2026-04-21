@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Models & data
+models/
+*.pkl
+*.pt
+*.parquet
+data/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
